@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Comments</h2>
+
+<form method="POST">
+    <input name="comment" placeholder="Write comment">
+    <button>Send</button>
+</form>
+
+{% for c in comments %}
+    <p>{{ c }}</p>
+{% endfor %}
+
+</body>
+</html>
